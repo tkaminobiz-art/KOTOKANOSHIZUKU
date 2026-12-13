@@ -22,12 +22,11 @@ Open `http://localhost:8090/`.
 
 - `index.html`: Production Plan B LP.
 - `recipe/index.html`: Recipe page.
-- `assets/mobile-b.css`: Production LP styling.
-- `assets/recipe.css`: Recipe page styling.
+- `assets/lp2026/css/site.css`, `assets/lp2026/css/flow.css`: Production LP and recipe page styling.
+- `assets/lp2026/img/`: Production images.
 - `REMOVED_PAGE_COPY_NOTES.md`: Reusable product facts and copy notes extracted from removed A/C pages.
 
 ## Replacement Notes
 
-- Replace `assets/images/product-jar-placeholder.png` when final product photography arrives.
 - Replace `mailto:info@example.com` purchase/contact links when Shopify or another EC destination is finalized.
 - Strengthen the bag-included gift appeal once real bag, box, and bottle photography is available.
