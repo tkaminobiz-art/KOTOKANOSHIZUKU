@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.kotoka-shizuku.com/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://www.kotoka-shizuku.com/assets/lp2026/img/v2/hero-gold-pc-1920.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kotoka-shizuku.com/assets/lp2026/img/v2/jar-photo2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kotoka-shizuku.com/assets/lp2026/img/v2/howto-done2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kotoka-shizuku.com/assets/lp2026/img/v2/gift-2box-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.kotoka-shizuku.com/recipe/</loc>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://www.kotoka-shizuku.com/assets/lp2026/img/v2/use-icecream-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.kotoka-shizuku.com/assets/lp2026/img/v2/use-toast-1200.webp</image:loc></image:image>
   </url>
 </urlset>

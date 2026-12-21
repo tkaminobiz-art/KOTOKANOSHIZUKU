@@ -16,7 +16,9 @@
 <meta property="og:image" content="https://www.kotoka-shizuku.com/assets/lp2026/og-2026b.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="古都華のしずくの瓶といちご">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="96x96" href="./favicon-96.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,17 +33,149 @@
 <link rel="stylesheet" href="./assets/lp2026/css/flow.css?v=20261112d">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "古都華のしずく",
-  "description": "奈良県産のいちご「古都華」でつくったコンフィチュール（清涼飲料水）。内容量180g。",
-  "image": "https://www.kotoka-shizuku.com/assets/lp2026/og-2026b.jpg",
-  "brand": { "@type": "Brand", "name": "古都華のしずく" },
-  "manufacturer": {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://www.kotoka-shizuku.com/#website",
+   "url": "https://www.kotoka-shizuku.com/",
+   "name": "古都華のしずく",
+   "alternateName": [
+    "ことかのしずく",
+    "KOTOKA - SHIZUKU"
+   ],
+   "inLanguage": "ja",
+   "publisher": {
+    "@id": "https://www.kotoka-shizuku.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.kotoka-shizuku.com/#organization",
+   "name": "SAT株式会社",
+   "department": {
     "@type": "Organization",
     "name": "SAT株式会社 奈良営業所",
-    "address": { "@type": "PostalAddress", "addressRegion": "奈良県", "addressLocality": "奈良市", "streetAddress": "佐保台西町143-1", "addressCountry": "JP" }
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "JP",
+     "addressRegion": "奈良県",
+     "addressLocality": "奈良市",
+     "streetAddress": "佐保台西町143-1"
+    }
+   },
+   "email": "sat00@sat-japan.net",
+   "logo": "https://www.kotoka-shizuku.com/favicon-96.png"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://www.kotoka-shizuku.com/#webpage",
+   "url": "https://www.kotoka-shizuku.com/",
+   "name": "古都華のしずく｜奈良県産古都華のコンフィチュール",
+   "description": "奈良県産のいちご「古都華」でつくったコンフィチュールです。牛乳に混ぜるといちごミルクに、アイスにかけるといちごソースになります。つくり方と贈りもの、買える場所をご案内します。",
+   "inLanguage": "ja",
+   "isPartOf": {
+    "@id": "https://www.kotoka-shizuku.com/#website"
+   },
+   "about": {
+    "@id": "https://www.kotoka-shizuku.com/#product"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.kotoka-shizuku.com/assets/lp2026/img/v2/hero-gold-pc-1920.webp"
+   }
+  },
+  {
+   "@type": "Product",
+   "@id": "https://www.kotoka-shizuku.com/#product",
+   "name": "古都華のしずく",
+   "description": "奈良県産のいちご「古都華」でつくったコンフィチュール（清涼飲料水）。原料のいちごは、すべて奈良県産の古都華です。牛乳に混ぜるといちごミルクに、アイスにかけるといちごソースになります。内容量180g。",
+   "image": [
+    "https://www.kotoka-shizuku.com/assets/lp2026/img/v2/jar-photo2-1200.webp",
+    "https://www.kotoka-shizuku.com/assets/lp2026/img/v2/hero-gold-pc-1920.webp",
+    "https://www.kotoka-shizuku.com/assets/lp2026/og-2026b.jpg"
+   ],
+   "gtin13": "4570232680012",
+   "category": "コンフィチュール（清涼飲料水）",
+   "brand": {
+    "@type": "Brand",
+    "name": "古都華のしずく",
+    "sameAs": [
+     "https://x.com/kotokashizuku"
+    ]
+   },
+   "manufacturer": {
+    "@id": "https://www.kotoka-shizuku.com/#organization"
+   },
+   "countryOfOrigin": {
+    "@type": "Country",
+    "name": "JP"
+   },
+   "weight": {
+    "@type": "QuantitativeValue",
+    "value": 180,
+    "unitCode": "GRM"
+   },
+   "additionalProperty": [
+    {
+     "@type": "PropertyValue",
+     "name": "原材料名",
+     "value": "いちご（古都華）、きび砂糖、有機レモン果汁／香料"
+    },
+    {
+     "@type": "PropertyValue",
+     "name": "保存方法",
+     "value": "直射日光・高温多湿を避けて保存（開封後は要冷蔵）"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.kotoka-shizuku.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "いちごミルクは、どのくらいの割合でつくればいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "古都華のしずく1に対して、牛乳4〜5が目安です。お好みで調整してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ジャムとはどう違いますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "牛乳や炭酸水などの飲みものと混ぜて楽しめるように、清涼飲料水の規格でつくっています。アイスやデザートのフルーツソースとしても使えます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "開けたあとは、どう保存すればいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "冷蔵庫で保存して、できるだけお早めにお召し上がりください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "沈殿物や色の変化が出ることはありますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "原料由来の沈殿物や、時間の経過による色の変化が出ることがあります。品質には問題ありません（ラベルの注意書きより）。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ふるさと納税の返礼品は、贈答用の箱に入って届きますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2本セット（寄附金額22,000円）は、贈答用の箱と袋に入れてお届けします。楽天ふるさと納税とふるさとチョイスで申し込めます。1本の返礼品（10,000円）は簡易包装です。どちらもレシピカードが付きます。"
+     }
+    }
+   ]
   }
+ ]
 }
 </script>
 </head>
