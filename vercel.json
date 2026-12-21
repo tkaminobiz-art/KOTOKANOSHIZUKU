@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/mobile-b", "destination": "/", "permanent": true },
+    { "source": "/mobile-b/", "destination": "/", "permanent": true }
+  ]
+}
