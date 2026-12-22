@@ -52,6 +52,8 @@
 /* ---------- 贈りもの：紙の地に戻し、黒金の箱を主役にする。写真の上端を見出しに揃える ---------- */
 .sec.gift { padding-top: calc(var(--sec-m) * 0.7); }
 .gift-furusato { border-top: 0; padding-top: 0; }
+/* 途中で折れない語が続く行の字間が、両端揃えで大きく開くのを防ぐ（2026-12-22） */
+.gift .prose p { text-align: left; text-align-last: auto; }
 @media (min-width: 900px) {
   .gift-grid { align-items: start; }
   .gift-photo { margin-top: 0.3em; position: sticky; top: calc(var(--head-h) + 24px); }
@@ -67,6 +69,19 @@
   -webkit-mask-image: var(--feather-x), var(--feather-y); mask-image: var(--feather-x), var(--feather-y); -webkit-mask-composite: source-in; mask-composite: intersect; }
 .howto-photos figcaption { text-align: center; }
 .more-title { border-top-color: var(--rule); }
+
+/* 1カラムの幅では節が縦に長く、節の高さに比例する波が見出しとボタンに重なる。
+   波の高さを固定し、節の上下の余白の中に収める（2026-12-22） */
+@media (max-width: 899px) {
+  .sec.howto { padding-top: 72px; padding-bottom: 64px; }
+  .sec.howto .e-stream { --wave-h: 28px; inset: 8px 0 0;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.9) 0, rgba(255, 255, 255, 0.35) 50%, rgba(255, 255, 255, 0.05) 100%) #fbf8f2;
+    --wave-top: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 75 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,100 C180,70 320,115 520,95 C720,75 880,110 1080,90 C1240,75 1360,100 1440,85 L1440,105 L0,105 Z'/%3E%3C/svg%3E");
+    --wave-bottom: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 1085 1440 30' preserveAspectRatio='none'%3E%3Cpath d='M0,1085 L1440,1085 L1440,1105 C1300,1130 1120,1080 900,1100 C700,1120 520,1085 300,1105 C160,1120 60,1090 0,1110 Z'/%3E%3C/svg%3E");
+    -webkit-mask: var(--wave-top) top / 100% var(--wave-h) no-repeat, var(--wave-bottom) bottom / 100% var(--wave-h) no-repeat, linear-gradient(#000 0 0) center / 100% calc(100% - var(--wave-h) * 2 + 2px) no-repeat;
+    mask: var(--wave-top) top / 100% var(--wave-h) no-repeat, var(--wave-bottom) bottom / 100% var(--wave-h) no-repeat, linear-gradient(#000 0 0) center / 100% calc(100% - var(--wave-h) * 2 + 2px) no-repeat; }
+  .sec.howto .e-stream svg { display: none; }
+}
 
 /* ---------- 製品情報：瓶が紙の上に浮く ---------- */
 .info-jar { mix-blend-mode: multiply;
